@@ -11,5 +11,6 @@
 # Source Artifacts
 !Directory.Build.props
 !global.json
+!*.cs
 !*.csproj
 !*.slnx
