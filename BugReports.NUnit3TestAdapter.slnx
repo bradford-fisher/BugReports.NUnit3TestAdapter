@@ -4,5 +4,6 @@
   <Project Path="BugReports.NUnit3TestAdapter.v6_0_1/BugReports.NUnit3TestAdapter.v6_0_1.csproj" />
   <Project Path="BugReports.NUnit3TestAdapter.v6_0_2_beta_1.WithDependencyModel/BugReports.NUnit3TestAdapter.v6_0_2_beta_1.WithDependencyModel.csproj" />
   <Project Path="BugReports.NUnit3TestAdapter.v6_0_2_beta_1/BugReports.NUnit3TestAdapter.v6_0_2_beta_1.csproj" />
+  <Project Path="BugReports.NUnit3TestAdapter.v6_1_0.WithDependencyModel/BugReports.NUnit3TestAdapter.v6_1_0.WithDependencyModel.csproj" />
   <Project Path="BugReports.NUnit3TestAdapter.v6_1_0/BugReports.NUnit3TestAdapter.v6_1_0.csproj" />
 </Solution>
