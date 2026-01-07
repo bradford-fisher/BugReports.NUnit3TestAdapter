@@ -9,4 +9,5 @@
 !.gitignore
 
 # Source Artifacts
+!*.csproj
 !*.slnx
