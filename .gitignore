@@ -9,5 +9,6 @@
 !.gitignore
 
 # Source Artifacts
+!Directory.Build.props
 !*.csproj
 !*.slnx
