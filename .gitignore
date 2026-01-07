@@ -4,3 +4,6 @@
 # Git Artifacts
 !.gitattributes
 !.gitignore
+
+# Source Artifacts
+!*.slnx
