@@ -1,6 +1,7 @@
 {
     "codeCoverage": {
         "Configuration": {
+            "CoverageFileName": "BugReports.NUnit3TestAdapter.v6_0_0.coverage.xml",
             "Format": "cobertura"
         }
     }
