@@ -3,6 +3,7 @@
 
 # Directories
 !BugReports.NUnit3TestAdapter.v6_0_0/
+!BugReports.NUnit3TestAdapter.v6_0_1/
 
 # Git Artifacts
 !.gitattributes
