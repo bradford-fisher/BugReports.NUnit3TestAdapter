@@ -1,6 +1,9 @@
 # Ignore Everything by Default
 *
 
+# Directories
+!BugReports.NUnit3TestAdapter.v6_0_0/
+
 # Git Artifacts
 !.gitattributes
 !.gitignore
